@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#E3F2FD"/>
+  <rect x="40" y="40" width="432" height="432" rx="68" fill="#ffffff" stroke="#1e88e5" stroke-width="14"/>
+  <path d="M40 408h432v-8a56 56 0 0 1-56 56H96a56 56 0 0 1-56-56z" fill="#00897b" transform="translate(0,-8)"/>
+  <g font-family="sans-serif" font-size="42" font-weight="bold" fill="#ffffff" text-anchor="middle">
+    <rect x="126" y="70" width="76" height="76" rx="16" fill="#e53935"/><text x="164" y="122">●</text>
+    <rect x="218" y="70" width="76" height="76" rx="16" fill="#1e88e5"/><text x="256" y="122">▲</text>
+    <rect x="310" y="70" width="76" height="76" rx="16" fill="#43a047"/><text x="348" y="122">■</text>
+    <rect x="126" y="162" width="76" height="76" rx="16" fill="#f9a825"/><text x="164" y="214">◆</text>
+    <rect x="218" y="162" width="76" height="76" rx="16" fill="#8e24aa"/><text x="256" y="214">★</text>
+    <rect x="310" y="162" width="76" height="76" rx="16" fill="#fb8c00"/><text x="348" y="214">♥</text>
+    <rect x="126" y="254" width="76" height="76" rx="16" fill="#00897b"/><text x="164" y="306">●</text>
+    <rect x="218" y="254" width="76" height="76" rx="16" fill="#c2185b"/><text x="256" y="306">▲</text>
+    <rect x="310" y="254" width="76" height="76" rx="16" fill="#1e88e5"/><text x="348" y="306">■</text>
+  </g>
+  <polygon points="62,200 92,178 92,222" fill="#1565c0"/>
+  <polygon points="450,200 420,178 420,222" fill="#1565c0"/>
+</svg>
